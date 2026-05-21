@@ -1,0 +1,50 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Instalar Dependências",
+            "type": "shell",
+            "command": "pip",
+            "args": ["install", "-r", "PythonProject/requirements.txt"],
+            "problemMatcher": [],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "Executar Testes",
+            "type": "shell",
+            "command": "python",
+            "args": ["PythonProject/test.py"],
+            "problemMatcher": [],
+            "group": {
+                "kind": "test",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "Iniciar GUI",
+            "type": "shell",
+            "command": "python",
+            "args": ["PythonProject/main.py"],
+            "problemMatcher": [],
+            "isBackground": false
+        },
+        {
+            "label": "Iniciar CLI",
+            "type": "shell",
+            "command": "python",
+            "args": ["PythonProject/entrada.py"],
+            "problemMatcher": [],
+            "isBackground": false
+        },
+        {
+            "label": "Verificar Sintaxe Python",
+            "type": "shell",
+            "command": "python",
+            "args": ["-m", "py_compile", "PythonProject/*.py"],
+            "problemMatcher": []
+        }
+    ]
+}

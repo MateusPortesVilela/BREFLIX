@@ -1,0 +1,32 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Pobreflix - GUI",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/PythonProject/main.py",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "cwd": "${workspaceFolder}/PythonProject"
+        },
+        {
+            "name": "Pobreflix - CLI",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/PythonProject/entrada.py",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "cwd": "${workspaceFolder}/PythonProject"
+        },
+        {
+            "name": "Pobreflix - Testes",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/PythonProject/test.py",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "cwd": "${workspaceFolder}/PythonProject"
+        }
+    ]
+}
